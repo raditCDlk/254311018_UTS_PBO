@@ -1,11 +1,8 @@
-
-abstract class LayananTrasnportasi {
+public abstract class LayananTrasnportasi {
 
     protected String namaDriver;
     protected double jarak;
     protected double saldoUser;
-
-    public abstract double hitungtarif();
 
     public LayananTrasnportasi(String namaDriver, double jarak, double saldoUser) {
         {
@@ -14,6 +11,9 @@ abstract class LayananTrasnportasi {
             this.saldoUser = saldoUser;
         }
     }
+
+    public abstract double hitungtarif();
+
     public void setJarak(double jarak) {
         if(jarak <=0){
             this.jarak =1;
